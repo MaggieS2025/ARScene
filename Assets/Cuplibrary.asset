@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f3b71a771f04aef8057fae3964fd78, type: 3}
+  m_Name: Cuplibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5743122318149623659
+  m_GuidHigh: 11921423916850507454
+  m_ReferenceObjects:
+  - m_GuidLow: 5018870782932797048
+    m_GuidHigh: 2523038074861259419
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: 1b7911f9352c9492eaccb2098e19a1d6, type: 3}
+  - m_GuidLow: 5613757766861143249
+    m_GuidHigh: 6090379279147999401
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: e7a07ad3f19c149fe88e2315fdab5546, type: 3}
+  - m_GuidLow: 5606884983976192905
+    m_GuidHigh: 7663690918214921867
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: a2478218040654a3280862ac4d0d6eb2, type: 3}
+  - m_GuidLow: 4868053405605289348
+    m_GuidHigh: 16611327197457463735
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: 36a0bc56a1c094196975c238855974ab, type: 3}

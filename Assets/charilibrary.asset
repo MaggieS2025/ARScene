@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f3b71a771f04aef8057fae3964fd78, type: 3}
+  m_Name: charilibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5035830124701759877
+  m_GuidHigh: 15517887844105586077
+  m_ReferenceObjects:
+  - m_GuidLow: 5045562878528635179
+    m_GuidHigh: 16047505391265554585
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: d8841a2c612174215bb36747a6fe773d, type: 3}
+  - m_GuidLow: 5579492119624587333
+    m_GuidHigh: 8234923295985916810
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: 1b7911f9352c9492eaccb2098e19a1d6, type: 3}
+  - m_GuidLow: 5640580406320294873
+    m_GuidHigh: 16259195934442604731
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: e7a07ad3f19c149fe88e2315fdab5546, type: 3}
+  - m_GuidLow: 5645766028473600426
+    m_GuidHigh: 5992743149624796600
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: 73001bebce8da4316afef25b9257cbff, type: 3}
+  - m_GuidLow: 5657239678369241085
+    m_GuidHigh: 2376818647914497431
+    m_Name: 
+    m_Entries:
+    - {fileID: -6831329414088302235, guid: 49c669bd8a8394fc7b1e2bf4ebb4b717, type: 3}
